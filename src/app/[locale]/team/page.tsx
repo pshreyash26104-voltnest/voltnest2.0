@@ -23,7 +23,7 @@ export async function generateMetadata({
 const CO_FOUNDERS = [
   { name: "Shreyash Patil", index: "01" },
   { name: "Aditya Shinde", index: "02" },
-  { name: "Prajwal Marthe", index: "03" },
+  { name: "Prajwal Marathe", index: "03" },
 ] as const;
 
 export default async function TeamPage({
