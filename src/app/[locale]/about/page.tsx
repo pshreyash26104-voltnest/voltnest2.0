@@ -77,7 +77,7 @@ export default async function AboutPage({
             {dict.brand.foundation}
           </p>
           <p className="mt-1 font-editorial text-2xl font-medium">
-            Equal co-founding leadership by Shreyash Patil, Aditya Shinde, and Prajwal Marthe.
+            Equal co-founding leadership by Shreyash Patil, Aditya Shinde, and Prajwal Marathe.
           </p>
         </div>
         <Link
